@@ -56,9 +56,13 @@ const footerGroups = [
 const friendSites = [
   { href: "https://sessochat.net", label: "Sesso Chat" },
   { href: "https://webcamsex.site", label: "Webcam Sex" },
-  { href: "https://modellewebcam.com", label: "Modelle Webcam" },
   { href: "https://livecamitalia.it", label: "Live Cam Italia" },
   { href: "https://webcamsex.co.za", label: "Webcam Sex South Africa" },
+  { href: "https://modellewebcam.com", label: "Modelle Webcam" },
+  { href: "https://webcamsex.africa", label: "Webcam Sex Africa" },
+  { href: "https://pleasurelist.co.za", label: "Pleasure List" },
+  { href: "https://sessowebcam.it", label: "Sesso Webcam" },
+  { href: "https://webcamsexsites.com", label: "Webcam Sex Sites" },
 ];
 
 export default function Footer() {
